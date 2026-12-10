@@ -1070,9 +1070,9 @@
   var PRINCIPAL=["salvador","vazquezmolina","santamaria_ub","catedral_bz","populo","murallas_bz","yedra","santamaria_cz","linarejos","nacimiento","borosa","segura","hornos","iznatoraf","campos_hp","acebeas"];
 
   /* Avisos de estado (revisados el 22 oct 2026) */
-  var AVISOS_FECHA="12 nov 2026";
+  var AVISOS_FECHA="10 dic 2026";
   var AVISOS={
-    borosa:"Obras en la Cerrada de Elías: según la Junta (prensa, 9 oct 2026) la ruta sigue abierta con un recorrido alternativo por pista forestal. La reapertura completa está prevista antes de que acabe 2026, sin fecha concreta: confírmalo antes de ir."
+    borosa:"Obras en la Cerrada de Elías: según la Junta (prensa, 9 oct 2026) la ruta sigue abierta con un recorrido alternativo por pista forestal. La Cerrada de Elías sigue clausurada por seguridad mientras se fijan las nuevas pasarelas (Junta, ago 2026). No hay noticia más reciente ni fecha de reapertura: confírmalo antes de ir."
   };
   var WEBS={};
   var GENERIC=[];
@@ -1645,7 +1645,7 @@
   ];
 
   /* ===== notas de reseñas (las actualiza la revisión automática; g = Google, ta = Tripadvisor, tf = TheFork sobre 10) ===== */
-  var NOTAS_FECHA="29 oct 2026";
+  var NOTAS_FECHA="10 dic 2026";
   var NOTAS={
     "Bar Martín":{g:[4.7,357]},
     "Bar La Bolera":{g:[4.6,609]},
@@ -1731,6 +1731,7 @@
     "Restaurante El Candil Tierra de Olivos":{g:[4.6,574]},
     "Restaurante Raisa":{g:[4.4,926]},
     "Restaurante Las Celadillas":{g:[4.6,871]},
+    "Restaurante Escobar *":{g:[4.5,221]},
     "Pinar de Amurjo":{g:[4.4,141]},
     "Palbuche":{g:[4.4,362]},
     "Restaurante Cortijo de Ramón *":{g:[4.7,271]}
@@ -1748,7 +1749,7 @@
     return '<p class="bnota">'+p.join(" · ")+pocas+(r.ojo?' · <b>'+escNote(r.ojo)+'</b>':'')+'</p>';
   }
   /* ===== contacto y horario (Google, oct 2026; t=teléfono, h=horario, rv=reserva o cola, web/ig/res/guia=enlaces) ===== */
-  var INFO={"Restaurante Mirasierra":{t:"953 713 044"},"El Bar-Restaurante Los Pinos *":{t:"953 496 205"},"Bar-Restaurante La Piscina *":{t:"664 68 59 28"}};
+  var INFO={"Restaurante Escobar *":{t:"953 43 72 70"},"La Casa del Cordero":{t:"953 19 54 77"},"Restaurante Las Celadillas":{t:"953 33 77 33"},"Restaurante Mirasierra":{t:"953 713 044"},"El Bar-Restaurante Los Pinos *":{t:"953 496 205"},"Bar-Restaurante La Piscina *":{t:"664 68 59 28"}};
   function infoHTML(n){
     var r=INFO[n]; if(!r) return "";
     return (r.h?'<p class="bhora">'+escNote(r.h)+'</p>':'')+(r.rv?'<p class="brv">'+escNote(r.rv)+'</p>':'');
@@ -1890,16 +1891,25 @@
 
 
   /* Eventos (los mantiene la revisión automática de los jueves) */
-  var EVENTOS_FUENTE="las agendas de Visitar Provincia de Jaén, EnJaén y los ayuntamientos (revisadas el 3 dic 2026)";
+  var EVENTOS_FUENTE="las agendas de Visitar Provincia de Jaén, EnJaén y los ayuntamientos (revisadas el 10 dic 2026)";
   var EVENTOS=[
-    {d1:"2026-12-05",d2:"2026-12-05",t:"«El retablo de las maravillas» (Els Joglars)",donde:"Cazorla",w:"Festival Internacional de Teatro de Cazorla.",url:"https://visitarprovinciajaen.com/cazorla/eventos/teatro-espectaculos/xxx-festival-internacional-teatro-cazorla-2026"},
-    {d1:"2026-12-06",d2:"2026-12-06",t:"Orfeón Santo Reino",donde:"Villanueva del Arzobispo",w:"A las 20:00, Otoño Cultural.",url:"https://visitarprovinciajaen.com/villanueva-del-arzobispo/eventos/cultura-religion/otono-cultural-2026-villanueva-del-arzobispo"},
-    {d1:"2026-12-07",d2:"2026-12-07",t:"«La vida extraordinaria» (teatro)",donde:"Cazorla",w:"Cierre del Festival Internacional de Teatro de Cazorla.",url:"https://visitarprovinciajaen.com/cazorla/eventos/teatro-espectaculos/xxx-festival-internacional-teatro-cazorla-2026"},
-{d1:"2026-12-05",d2:"2026-12-05",t:"Observación astronómica «Diciembre bajo las estrellas»",donde:"Castillo de Hornos",w:"Con reserva previa y plazas limitadas; hora no indicada.",url:"https://visitarprovinciajaen.com/hornos/eventos/otros-eventos/observacion-astronomica-diciembre-bajo-las-estrellas-en-el-hornos-2026"},
-{d1:"2026-12-08",d2:"2026-12-08",t:"Justas, torneos y juicios por combate (charla y recreación)",donde:"Castillo de Segura de la Sierra",w:"Gratis con la entrada al castillo; hora no indicada.",url:"https://visitarprovinciajaen.com/segura-de-la-sierra/eventos/cultura-religion/justas-torneos-y-juicios-por-combate-charla-y-recreacion-en-el-segura-de-la-sierra-2026"},
 {d1:"2026-12-11",d2:"2026-12-11",t:"«Al fin solos» (comedia)",donde:"Teatro Municipal Emilio de la Cruz · Orcera",w:"Grupo de Teatro Felicia. 5 €; hora no indicada.",url:"https://visitarprovinciajaen.com/orcera/eventos/teatro-espectaculos/al-fin-solos-comedia-del-grupo-de-teatro-felicia-orcera-2026"},
 {d1:"2026-12-11",d2:"2026-12-11",t:"«De súbito la luz» (teatro)",donde:"Úbeda",w:"Muestra de Teatro de Otoño. Gratis.",url:"https://visitarprovinciajaen.com/ubeda/eventos/teatro-espectaculos/de-subito-la-luz-muestra-teatro-otono-ubeda-2026"},
-{d1:"2026-12-13",d2:"2026-12-13",t:"Zambombada de Cortijos Nuevos",donde:"Cortijos Nuevos · Segura de la Sierra",w:"Coros y danzas, acordeonistas y música rociera; por la noche DJ y barra. Hora no indicada.",url:"https://visitarprovinciajaen.com/segura-de-la-sierra/eventos/musica-conciertos/zambombada-de-cortijos-nuevos-segura-de-la-sierra-2026"}
+{d1:"2026-12-12",d2:"2026-12-12",t:"Zambomba «Aires de Navidad»",donde:"Quesada",w:"A las 19:00 en la Plaza de la Constitución. Entrada libre.",url:"https://visitarprovinciajaen.com/quesada/eventos/musica-conciertos/zambomba-aires-de-navidad-con-jeromo-segura-y-alejandra-almendro-quesada-2026"},
+{d1:"2026-12-12",d2:"2026-12-14",t:"Jornadas Alcoraides (100 años de Chilluévar)",donde:"Chilluévar",w:"Sin programa detallado en la ficha.",url:"https://visitarprovinciajaen.com/chilluever/eventos/otros-eventos/jornadas-alcoraides-100-anos-de-chilluevar-chilluevar-2026"},
+{d1:"2026-12-12",d2:"2026-12-13",t:"Copa de Andalucía de Escalada de Bloque",donde:"Rocódromo municipal · Cazorla",w:"Se pueden ver las rondas como público.",url:"https://visitarprovinciajaen.com/cazorla/eventos/deportes-motor/3-prueba-copa-de-andalucia-de-escalada-de-bloque-en-cazorla-cazorla-2026"},
+{d1:"2026-12-12",d2:"2026-12-13",t:"III Baile de Otoño «La Úbeda del siglo XIX»",donde:"Úbeda",w:"Baile el 12 a las 20:00 y 20:45 en el palacio Vela de los Cobos; el 13 duelo 11:30 y paseo 12:30. Con inscripción en SEMER (953 75 79 16).",url:"https://visitarprovinciajaen.com/ubeda/eventos/otros-eventos/iii-baile-de-otono-la-ubeda-del-siglo-xix-ubeda-2026"},
+{d1:"2026-12-12",d2:"2026-12-12",t:"XXIII Pregón de Navidad",donde:"Baeza",w:"Hora no indicada.",url:"https://visitarprovinciajaen.com/baeza/eventos/otros-eventos/xxiii-pregon-de-navidad-de-la-ciudad-de-baeza-baeza-2026"},
+{d1:"2026-12-13",d2:"2026-12-13",t:"Zambombada de Cortijos Nuevos",donde:"Cortijos Nuevos · Segura de la Sierra",w:"Coros y danzas, acordeonistas y música rociera; por la noche DJ y barra. Hora no indicada.",url:"https://visitarprovinciajaen.com/segura-de-la-sierra/eventos/musica-conciertos/zambombada-de-cortijos-nuevos-segura-de-la-sierra-2026"},
+{d1:"2026-12-13",d2:"2026-12-13",t:"Cabalgata de Papá Noel",donde:"Villacarrillo",w:"Sale a las 18:00 del Ayuntamiento y acaba en el paseo Santo Cristo.",url:"https://visitarprovinciajaen.com/villacarrillo/eventos/otros-eventos/cabalgata-de-papa-noel-de-villacarrillo-villacarrillo-2026"},
+{d1:"2026-12-18",d2:"2026-12-20",t:"Mercado Navideño",donde:"Plaza Mayor · Villanueva del Arzobispo",w:"Talleres, circo, fuego y atracciones. Hora no indicada.",url:"https://visitarprovinciajaen.com/villanueva-del-arzobispo/eventos/otros-eventos/mercado-navideno-de-villanueva-del-arzobispo-villanueva-del-arzobispo-2026"},
+{d1:"2026-12-18",d2:"2026-12-18",t:"Una Nochebuena en el Camino (coros rocieros)",donde:"Teatro Coliseo · Villacarrillo",w:"A las 20:30.",url:"https://visitarprovinciajaen.com/villacarrillo/eventos/musica-conciertos/una-nochebuena-en-el-camino-coros-rocieros-en-villacarrillo-villacarrillo-2026"},
+{d1:"2026-12-19",d2:"2026-12-19",t:"XI Belén Viviente",donde:"Villacarrillo",w:"A las 20:00 en el entorno de la parroquia de la Asunción.",url:"https://visitarprovinciajaen.com/villacarrillo/eventos/otros-eventos/ix-belen-viviente-de-villacarrillo-villacarrillo-2026"},
+{d1:"2026-12-19",d2:"2026-12-19",t:"Harry Potter Sinfónico (Hesperian Symphony Orchestra)",donde:"Baeza",w:"Entradas numeradas desde 20 €; hora no indicada.",url:"https://visitarprovinciajaen.com/baeza/eventos/musica-conciertos/harry-potter-sinfonico-con-la-hesperian-symphony-orchestra-festival-baeza-2026"},
+{d1:"2026-12-19",d2:"2026-12-20",t:"Mercadillo navideño de ALCISER",donde:"Úbeda",w:"De 11:00 a 21:00.",url:"https://visitarprovinciajaen.com/ubeda/eventos/otros-eventos/mercadillo-navideno-de-alciser-en-ubeda-ubeda-2026"},
+{d1:"2026-12-19",d2:"2026-12-19",t:"PekeTube Fest, el musical",donde:"Villanueva del Arzobispo",w:"Entrada anticipada 8 €, taquilla 10 €; hora no indicada.",url:"https://visitarprovinciajaen.com/villanueva-del-arzobispo/eventos/otros-eventos/peketube-fest-el-musical-en-villanueva-del-arzobispo-villanueva-del-arzobispo-2026"},
+{d1:"2026-12-20",d2:"2026-12-20",t:"Navidad a ritmo de Gospel (Alabama Gospel Choir)",donde:"Teatro Montemar · Baeza",w:"Desde 27,75 € más gastos; hora no indicada.",url:"https://visitarprovinciajaen.com/baeza/eventos/musica-conciertos/navidad-a-ritmo-de-gospel-alabama-gospel-choir-en-baeza-baeza-2026"},
+{d1:"2026-12-20",d2:"2026-12-20",t:"«La delicadeza» (ALCO Teatro)",donde:"Teatro Regio · Villanueva del Arzobispo",w:"Hora y precio no indicados.",url:"https://visitarprovinciajaen.com/villanueva-del-arzobispo/eventos/teatro-espectaculos/la-delicadeza-de-alco-teatro-en-villanueva-del-arzobispo-villanueva-del-arzobispo-2026"}
   ];
   function eventosEn(days){
     var a=isoDay(days[0]), b=isoDay(days[days.length-1]);
@@ -2058,6 +2068,7 @@
       {n:"La Mesa Segureña", dir:"c/ Postigo 2 · Segura de la Sierra", w:"Cordero segureño y chuletón que se termina en la mesa sobre barro caliente; terraza con vistas.", cierra:"", g:[38.2990,-2.6514]},
       {n:"Mirador de Messía de Leiva *", dir:"Segura de la Sierra", w:"Cocina más tradicional, alternativa a La Mesa Segureña.", cierra:""},
       {n:"Restaurante El Candil Tierra de Olivos", dir:"c/ Quijote 4 · Cortijos Nuevos", w:"Cocina andaluza a buen precio, de camino entre Las Villas y Hornos.", cierra:""},
+      {n:"Restaurante Escobar *", dir:"Aldea Los Atascaderos · Santiago-Pontones", w:"Restaurante de aldea con muy buena nota en Google y Tripadvisor; una sola fuente sobre la carta y el horario: llama antes.", cierra:""},
       {n:"Restaurante Mirasierra", dir:"Hotel Mirásierra · Pontones", w:"Cocina regional andaluza, raciones y tapas en el hotel; con sello Degusta Jaén.", cierra:""},
       {n:"El Bar-Restaurante Los Pinos *", dir:"c/ Carretera de Hornos 2 · Segura de la Sierra", w:"Desayunos, comidas y platos calientes; la dirección de la ficha oficial no coincide del todo con la pensión de Cortijos Nuevos.", cierra:""},
       {n:"Restaurante Raisa", dir:"c/ Puerta Nueva 35 · Hornos", w:"Horno de leña: cabrito, carne de monte y brasa, en un local rústico.", cierra:"", g:[38.21654,-2.71705]},
@@ -2320,6 +2331,7 @@
     {t:"pie", n:"Las Acebeas – mirador del Navalperal (PR-A 176)", d:"~3,3 km de ida · fácil-media", w:"Bosque de acebos y mirador a 1.640 m sobre la sierra de Segura.", ini:[38.3337,-2.5849]},
     {t:"pie", n:"Pontones – Cañón del Segura, Charco del Humo y Cueva del Agua (circular) *", d:"~15,5 km · ~5 h 20 min · media · 383 m de desnivel", w:"Circular desde Pontones: mirador sobre el salto del Charco del Humo, la Cueva del Agua hacia el km 8 y el cañón del Segura. Parte no está señalizada: lleva track GPS y agua (no hay fuentes). Una sola fuente (crónica de oct 2026) y punto de salida aproximado.", ini:[38.1190,-2.6684]},
     {t:"pie", n:"Embalse de Las Anchuricas desde el nacimiento de La Toba (PR-A 128) *", d:"~5,7 km solo ida · ~1 h 30 min · fácil", w:"Camino sencillo por pista forestal desde junto al nacimiento de La Toba hasta el embalse de Las Anchuricas, en Santiago-Pontones. Una sola fuente (Jaén Paraíso Interior) y punto de salida aproximado: confirma la salida antes de ir.", ini:[38.1827,-2.5603]},
+    {t:"pie", n:"Nacimiento del Segura – Mirador de Juan León *", d:"~5,6 km · lineal · media · 317 m", w:"Sale de la JF-7047, a 0,5 km de Pontones hacia Santiago de la Espada (indicación «Fuente Segura»), por pinares y valles cársticos hasta un mirador con buitres leonados y vistas al Tranco y a Los Centenares; acaba en la zona recreativa del nacimiento. Una sola fuente (Jaén Paraíso Interior) y sin coordenadas; con nieve, cuidado.", ini:[38.1184,-2.6702]},
     {t:"pie", n:"Pontones – nacimiento del Segura por el río", d:"~10 km · ~4 h", w:"Siguiendo el Segura desde Pontones hasta Fuente Segura de Abajo.", ini:[38.1184,-2.6702]},
     {t:"pie", n:"Pozas del río Zumeta", d:"Paseo circular · ~1 h · muy fácil", w:"Pasarelas por las pozas y cascadas de Santiago de la Espada.", ini:[38.1132,-2.5692]},
     {t:"pie", n:"Huelga Utrera – Charco del Humo – Cueva del Agua – Poyotello (PR-A 195) *", d:"~6 km solo ida · ~4 h ida y vuelta · media", w:"Lineal por la ribera izquierda del Segura entre paredes verticales y cuevas; desvío al Charco del Humo en el km 4 y Cueva del Agua hacia el km 4,7. Termina en Poyotello (1.440 m); el tramo final es el más duro. Se puede hacer de arriba abajo desde Poyotello. Una sola fuente (Jaén Paraíso Interior) y sin punto de salida verificado: lleva track.", ini:[38.1456,-2.6235]},
